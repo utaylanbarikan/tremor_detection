@@ -1,0 +1,34 @@
+{
+  "paths": {
+    "data_dir": "data",
+    "fig_dir": "outputs/figures",
+    "det_dir": "outputs/detections"
+  },
+  "data": {
+    "client": "EARTHSCOPE",
+    "network": "CN",
+    "stations": "PGC,LZB,SNB,VGZ",
+    "channels": "HHN,HHE,BHN,BHE",
+    "start_time": "2018-05-15T00:00:00",
+    "duration_sec": 21600
+  },
+  "preprocess": {
+    "freqmin": 2.0,
+    "freqmax": 8.0,
+    "taper_sec": 30.0,
+    "corners": 4,
+    "fft_taper": [0.01, 0.05, 35.0, 45.0]
+  },
+  "envelope": {
+    "lowpass_freq": 0.2,
+    "target_sr": 1.0,
+    "corners": 4
+  },
+  "detector": {
+    "window_sec": 300,
+    "step_sec": 60,
+    "cc_thresh": 0.6,
+    "vs_min": 2.5,
+    "vs_max": 4.5
+  }
+}

@@ -1,0 +1,12 @@
+name: tremor_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - ipykernel
+  - pandas
+  - scipy
+  - numpy
+  - matplotlib
+  - obspy
+prefix: /home/ulast/miniforge3/envs/tremor_env

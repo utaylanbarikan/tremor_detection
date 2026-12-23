@@ -1,0 +1,6 @@
+data/*.xml
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.mseed
+src/notebooks/
